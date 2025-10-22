@@ -81,6 +81,7 @@ if (isset($_GET['card'])) {
 }
 
 $gameOver = (count($found) === count($cards) && count($cards) > 0);
+// var_dump($cards);
 
 if ($gameOver) {
 

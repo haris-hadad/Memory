@@ -22,6 +22,6 @@ $top = Score::getTop10();
 </tr>
 <?php endforeach; ?>
 </table>
-<a href="index.php">Retour</a>
+<a href="game.php">Retour</a>
 </body>
 </html>

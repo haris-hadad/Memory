@@ -38,6 +38,6 @@ $player = Player::findOrCreate($_SESSION['username']);
     <?php endforeach; ?>
 </table>
 
-<a href="game.php">Rejouer</a>
+<a href="game.php">Retour</a>
 </body>
 </html>
